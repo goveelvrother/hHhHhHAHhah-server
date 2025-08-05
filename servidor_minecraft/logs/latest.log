@@ -1,0 +1,428 @@
+[19:11:48] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[19:11:48] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[19:11:48] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[19:11:48] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2860 for Minecraft 1.12.2 loading
+[19:11:48] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_462, running on Linux:amd64:6.8.0-1030-azure, installed at /usr/lib/jvm/java-8-openjdk-amd64/jre
+[19:11:48] [main/ERROR] [FML]: Unable to read the jar file Fapcraft 1.12.2 v1.1.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.extractPacked(LibraryManager.java:200) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.cleanDirectory(LibraryManager.java:169) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.setup(LibraryManager.java:97) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:106) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:48] [main/ERROR] [FML]: Unable to read the jar file TF2-Stuff-Reloaded-1.12.2-1.7.3a.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.extractPacked(LibraryManager.java:200) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.cleanDirectory(LibraryManager.java:169) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.setup(LibraryManager.java:97) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:106) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:48] [main/ERROR] [FML]: Unable to read the jar file music_player-forge-1.12.2-2.1.1.331.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.extractPacked(LibraryManager.java:200) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.cleanDirectory(LibraryManager.java:169) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.setup(LibraryManager.java:97) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:106) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:48] [main/INFO] [FML]: Searching /workspaces/hHhHhHAHhah-server/servidor_minecraft/./mods for mods
+[19:11:48] [main/ERROR] [FML]: Unable to read the jar file Fapcraft 1.12.2 v1.1.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:366) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:48] [main/WARN] [FML]: Found FMLCorePluginContainsFMLMod marker in memeloadscreen-1.0.0.jar. This is not recommended, @Mods should be in a separate jar from the coremod.
+[19:11:48] [main/WARN] [FML]: The coremod com.kamefrede.memeloadscreen.asm.CorePlugin does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[19:11:48] [main/WARN] [FML]: The coremod JoJo Meme Loadscreen Plugin (com.kamefrede.memeloadscreen.asm.CorePlugin) is not signed!
+[19:11:48] [main/ERROR] [FML]: Unable to read the jar file music_player-forge-1.12.2-2.1.1.331.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:366) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:48] [main/WARN] [FML]: Found FMLCorePluginContainsFMLMod marker in OpenModsLib-1.12.2-0.12.2.jar. This is not recommended, @Mods should be in a separate jar from the coremod.
+[19:11:49] [main/WARN] [FML]: The coremod openmods.core.OpenModsCorePlugin does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[19:11:49] [main/INFO] [FML]: Loading tweaker optifine.OptiFineForgeTweaker from OptiFine_1.12.2_HD_U_F5.jar
+[19:11:49] [main/WARN] [FML]: Found FMLCorePluginContainsFMLMod marker in Quark-r1.6-179.jar. This is not recommended, @Mods should be in a separate jar from the coremod.
+[19:11:49] [main/WARN] [FML]: The coremod Quark Plugin (vazkii.quark.base.asm.LoadingPlugin) is not signed!
+[19:11:49] [main/ERROR] [FML]: Unable to read the jar file TF2-Stuff-Reloaded-1.12.2-1.7.3a.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:366) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:265) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:107) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:87) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:47) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:62) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_462]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_462]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_462]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [forge-1.12.2-14.23.5.2860.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:34) [forge-1.12.2-14.23.5.2860.jar:?]
+[19:11:49] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[19:11:49] [main/INFO] [LaunchWrapper]: Loading tweak class name optifine.OptiFineForgeTweaker
+[19:11:49] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[19:11:49] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[19:11:49] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[19:11:49] [main/INFO] [LaunchWrapper]: Calling tweak class optifine.OptiFineForgeTweaker
+[19:11:49] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: acceptOptions
+[19:11:49] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: Forge server detected, skipping class transformer
+[19:11:49] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[19:11:50] [main/INFO] [FML]: Found valid fingerprint for Minecraft Forge. Certificate fingerprint e3c3d50c7c986df74c645c0ac54639741c90a557
+[19:11:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[19:11:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[19:11:51] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[19:11:51] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[19:11:51] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[19:11:51] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[19:11:51] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[19:11:51] [main/INFO] [STDOUT]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: getLaunchArguments
+[19:11:51] [main/INFO] [Quark ASM]: Transforming net.minecraft.world.WorldServer
+[19:11:51] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [areAllPlayersAsleep, func_73056_e] Descriptor ()Z)
+[19:11:51] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:51] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:51] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [wakeAllPlayers, func_73053_d] Descriptor ()V)
+[19:11:51] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:51] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.entity.Entity
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [move, func_70091_d] Descriptor (Lnet/minecraft/entity/MoverType;DDD)V)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/entity/Entity.func_145775_I ()V
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [onEntityUpdate, func_70030_z] Descriptor ()V)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.enchantment.Enchantment
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [canApply, func_92089_a] Descriptor (Lnet/minecraft/item/ItemStack;)Z)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node IRETURN
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.entity.item.EntityItem
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [onUpdate, func_70071_h_] Descriptor ()V)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.item.ItemStack
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [getTextComponent, func_151000_E] Descriptor ()Lnet/minecraft/util/text/ITextComponent;)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node ARETURN
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.block.BlockDynamicLiquid
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [isBlocked, func_176372_g] Descriptor (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;)Z)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node IRETURN
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node IRETURN
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Transforming net.minecraft.block.BlockPistonBase
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [canPush, func_185646_a] Descriptor (Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumFacing;ZLnet/minecraft/util/EnumFacing;)Z)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/block/Block.hasTileEntity (Lnet/minecraft/block/state/IBlockState;)Z
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [doMove, func_176319_a] Descriptor (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumFacing;Z)Z)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/block/state/BlockPistonStructureHelper.func_177254_c ()Ljava/util/List;
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [doMove, func_176319_a] Descriptor (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumFacing;Z)Z)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node INVOKESPECIAL net/minecraft/block/state/BlockPistonStructureHelper.<init> (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumFacing;Z)V
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:52] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [checkForMove, func_176316_e] Descriptor (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;)V)
+[19:11:52] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:52] [main/INFO] [Quark ASM]: Located patch target node INVOKESPECIAL net/minecraft/block/state/BlockPistonStructureHelper.<init> (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/EnumFacing;Z)V
+[19:11:52] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:53] [main/INFO] [Quark ASM]: Transforming net.minecraft.tileentity.TileEntityPiston
+[19:11:53] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [update, func_73660_a] Descriptor ()V)
+[19:11:53] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:53] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:53] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [clearPistonTileEntity, func_145866_f] Descriptor ()V)
+[19:11:53] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:53] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/world/World.func_180501_a (Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;I)Z
+[19:11:53] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:53] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [update, func_73660_a] Descriptor ()V)
+[19:11:53] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:53] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/world/World.func_180501_a (Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;I)Z
+[19:11:53] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:54] [main/INFO] [Quark ASM]: Transforming net.minecraft.enchantment.EnchantmentDamage
+[19:11:54] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [canApply, func_92089_a] Descriptor (Lnet/minecraft/item/ItemStack;)Z)
+[19:11:54] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:54] [main/INFO] [Quark ASM]: Located patch target node IRETURN
+[19:11:54] [main/INFO] [Quark ASM]: Located patch target node IRETURN
+[19:11:54] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:54] [main/INFO] [Quark ASM]: Transforming net.minecraft.entity.item.EntityMinecart
+[19:11:54] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [killMinecart, func_94095_a] Descriptor (Lnet/minecraft/util/DamageSource;)V)
+[19:11:54] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:54] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/entity/item/EntityMinecart.func_70099_a (Lnet/minecraft/item/ItemStack;F)Lnet/minecraft/entity/item/EntityItem;
+[19:11:54] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:54] [main/INFO] [Quark ASM]: Transforming net.minecraft.entity.item.EntityBoat
+[19:11:54] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [attackEntityFrom, func_70097_a] Descriptor (Lnet/minecraft/util/DamageSource;F)Z)
+[19:11:54] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:54] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/entity/item/EntityBoat.func_145778_a (Lnet/minecraft/item/Item;IF)Lnet/minecraft/entity/item/EntityItem;
+[19:11:54] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:54] [main/INFO] [Quark ASM]: Transforming net.minecraft.item.ItemBanner
+[19:11:54] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [appendHoverTextFromTileEntityTag, func_185054_a] Descriptor (Lnet/minecraft/item/ItemStack;Ljava/util/List;)V)
+[19:11:54] [main/INFO] [Quark ASM]: Failed to locate the method!
+[19:11:54] [main/INFO] [Quark ASM]: Transforming net.minecraft.entity.ai.EntityAITarget
+[19:11:54] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [isSuitableTarget, func_179445_a] Descriptor (Lnet/minecraft/entity/EntityLiving;Lnet/minecraft/entity/EntityLivingBase;ZZ)Z)
+[19:11:54] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:54] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:55] [main/INFO] [Quark ASM]: Transforming net.minecraft.item.crafting.RecipesBanners$RecipeAddPattern
+[19:11:55] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [matches, func_77569_a] Descriptor (Lnet/minecraft/inventory/InventoryCrafting;Lnet/minecraft/world/World;)Z)
+[19:11:55] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:55] [main/INFO] [Quark ASM]: Located patch target node INVOKESTATIC net/minecraft/tileentity/TileEntityBanner.func_175113_c (Lnet/minecraft/item/ItemStack;)I
+[19:11:55] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:55] [main/INFO] [Quark ASM]: Transforming net.minecraft.inventory.ContainerMerchant
+[19:11:55] [main/INFO] [Quark ASM]: Applying Transformation to method (Names [transferStackInSlot, func_82846_b] Descriptor (Lnet/minecraft/entity/player/EntityPlayer;I)Lnet/minecraft/item/ItemStack;)
+[19:11:55] [main/INFO] [Quark ASM]: Located Method, patching...
+[19:11:55] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/inventory/ContainerMerchant.func_75135_a (Lnet/minecraft/item/ItemStack;IIZ)Z
+[19:11:55] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/inventory/ContainerMerchant.func_75135_a (Lnet/minecraft/item/ItemStack;IIZ)Z
+[19:11:55] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/inventory/ContainerMerchant.func_75135_a (Lnet/minecraft/item/ItemStack;IIZ)Z
+[19:11:55] [main/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/inventory/ContainerMerchant.func_75135_a (Lnet/minecraft/item/ItemStack;IIZ)Z
+[19:11:55] [main/INFO] [Quark ASM]: Patch result: true
+[19:11:55] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Starting minecraft server version 1.12.2
+[19:11:55] [Server thread/INFO] [FML]: MinecraftForge v14.23.5.2860 Initialized
+[19:11:56] [Server thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[19:11:56] [Server thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[19:11:56] [Server thread/INFO] [FML]: Replaced 1227 ore ingredients
+[19:11:56] [Server thread/INFO] [FML]: Searching /workspaces/hHhHhHAHhah-server/servidor_minecraft/./mods for mods
+[19:11:57] [Server thread/INFO] [FML]: Disabling mod cml it is client side only.
+[19:11:57] [Server thread/WARN] [FML]: Zip file Fapcraft 1.12.2 v1.1.jar failed to read properly, it will be ignored
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.common.discovery.JarDiscoverer.discover(JarDiscoverer.java:56) [JarDiscoverer.class:?]
+	at net.minecraftforge.fml.common.discovery.ContainerType.findMods(ContainerType.java:47) [ContainerType.class:?]
+	at net.minecraftforge.fml.common.discovery.ModCandidate.explore(ModCandidate.java:74) [ModCandidate.class:?]
+	at net.minecraftforge.fml.common.discovery.ModDiscoverer.identifyMods(ModDiscoverer.java:93) [ModDiscoverer.class:?]
+	at net.minecraftforge.fml.common.Loader.identifyMods(Loader.java:427) [Loader.class:?]
+	at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:568) [Loader.class:?]
+	at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98) [FMLServerHandler.class:?]
+	at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333) [FMLCommonHandler.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:125) [nz.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486) [MinecraftServer.class:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_462]
+[19:11:57] [Server thread/WARN] [FML]: Zip file music_player-forge-1.12.2-2.1.1.331.jar failed to read properly, it will be ignored
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.common.discovery.JarDiscoverer.discover(JarDiscoverer.java:56) [JarDiscoverer.class:?]
+	at net.minecraftforge.fml.common.discovery.ContainerType.findMods(ContainerType.java:47) [ContainerType.class:?]
+	at net.minecraftforge.fml.common.discovery.ModCandidate.explore(ModCandidate.java:74) [ModCandidate.class:?]
+	at net.minecraftforge.fml.common.discovery.ModDiscoverer.identifyMods(ModDiscoverer.java:93) [ModDiscoverer.class:?]
+	at net.minecraftforge.fml.common.Loader.identifyMods(Loader.java:427) [Loader.class:?]
+	at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:568) [Loader.class:?]
+	at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98) [FMLServerHandler.class:?]
+	at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333) [FMLCommonHandler.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:125) [nz.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486) [MinecraftServer.class:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_462]
+[19:11:57] [Server thread/WARN] [FML]: Zip file TF2-Stuff-Reloaded-1.12.2-1.7.3a.jar failed to read properly, it will be ignored
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:231) ~[?:1.8.0_462]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:157) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:169) ~[?:1.8.0_462]
+	at java.util.jar.JarFile.<init>(JarFile.java:133) ~[?:1.8.0_462]
+	at net.minecraftforge.fml.common.discovery.JarDiscoverer.discover(JarDiscoverer.java:56) [JarDiscoverer.class:?]
+	at net.minecraftforge.fml.common.discovery.ContainerType.findMods(ContainerType.java:47) [ContainerType.class:?]
+	at net.minecraftforge.fml.common.discovery.ModCandidate.explore(ModCandidate.java:74) [ModCandidate.class:?]
+	at net.minecraftforge.fml.common.discovery.ModDiscoverer.identifyMods(ModDiscoverer.java:93) [ModDiscoverer.class:?]
+	at net.minecraftforge.fml.common.Loader.identifyMods(Loader.java:427) [Loader.class:?]
+	at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:568) [Loader.class:?]
+	at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98) [FMLServerHandler.class:?]
+	at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333) [FMLCommonHandler.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:125) [nz.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486) [MinecraftServer.class:?]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_462]
+[19:11:57] [Server thread/INFO] [FML]: Forge Mod Loader has identified 20 mods to load
+[19:11:57] [Server thread/WARN] [FML]: Missing English translation for FML: assets/fml/lang/en_us.lang
+[19:11:57] [Server thread/WARN] [FML]: Missing English translation for aggressive-chickens: assets/aggressive-chickens/lang/en_us.lang
+[19:11:57] [Server thread/WARN] [FML]: Missing English translation for subcommonlib: assets/subcommonlib/lang/en_us.lang
+[19:11:57] [Server thread/INFO] [FML]: FML has found a non-mod file cml-1.12.2-1.2.jar in your mods directory. It will now be injected into your classpath. This could severe stability issues, it should be removed if possible.
+[19:11:57] [Server thread/INFO] [FML]: FML has found a non-mod file Fapcraft 1.12.2 v1.1.jar in your mods directory. It will now be injected into your classpath. This could severe stability issues, it should be removed if possible.
+[19:11:57] [Server thread/INFO] [FML]: FML has found a non-mod file memeloadscreen-1.0.0.jar in your mods directory. It will now be injected into your classpath. This could severe stability issues, it should be removed if possible.
+[19:11:57] [Server thread/INFO] [FML]: FML has found a non-mod file music_player-forge-1.12.2-2.1.1.331.jar in your mods directory. It will now be injected into your classpath. This could severe stability issues, it should be removed if possible.
+[19:11:57] [Server thread/INFO] [FML]: FML has found a non-mod file TF2-Stuff-Reloaded-1.12.2-1.7.3a.jar in your mods directory. It will now be injected into your classpath. This could severe stability issues, it should be removed if possible.
+[19:11:58] [Server thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, openmodscore, dnzskibiditoilet_de, aggressive-chickens, autoreglib, fnafmusicmod, howlingmoon, waila, jei, openblocks, openmods, quark, rpginventory, subcommonlib, tor, trolltrolltrollmod, uteamcore] at CLIENT
+[19:11:58] [Server thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, FML, forge, openmodscore, dnzskibiditoilet_de, aggressive-chickens, autoreglib, fnafmusicmod, howlingmoon, waila, jei, openblocks, openmods, quark, rpginventory, subcommonlib, tor, trolltrolltrollmod, uteamcore] at SERVER
+[19:11:58] [Server thread/INFO] [FML]: Processing ObjectHolder annotations
+[19:11:58] [Server thread/INFO] [FML]: Found 1274 ObjectHolder annotations
+[19:11:58] [Server thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[19:11:58] [Server thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[19:11:58] [Server thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[19:11:58] [Forge Version Check/INFO] [forge.VersionCheck]: [uteamcore] Starting version check at https://api.u-team.info/update/uteamcore.json
+[19:11:59] [Forge Version Check/INFO] [forge.VersionCheck]: [uteamcore] Found status: UP_TO_DATE Target: null
+[19:11:59] [Forge Version Check/INFO] [forge.VersionCheck]: [openblocks] Starting version check at http://openmods.info/versions/openblocks.json
+[19:11:59] [Server thread/INFO] [Quark ASM]: Transforming net.minecraft.util.DamageSource
+[19:11:59] [Server thread/INFO] [Quark ASM]: Applying Transformation to method (Names [causePlayerDamage, func_76365_a] Descriptor (Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/util/DamageSource;)
+[19:11:59] [Server thread/INFO] [Quark ASM]: Located Method, patching...
+[19:11:59] [Server thread/INFO] [Quark ASM]: Patch result: true
+[19:12:00] [Forge Version Check/INFO] [forge.VersionCheck]: [openblocks] Found status: AHEAD Target: null
+[19:12:00] [Forge Version Check/INFO] [forge.VersionCheck]: [openmods] Starting version check at http://openmods.info/versions/openmodslib.json
+[19:12:00] [Forge Version Check/INFO] [forge.VersionCheck]: [openmods] Found status: AHEAD Target: null
+[19:12:00] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
+[19:12:00] [Server thread/INFO] [Quark]: Module management is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module misc is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module tweaks is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module decoration is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module vanity is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module client is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module world is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module building is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module automation is enabled
+[19:12:00] [Server thread/INFO] [Quark]: Module experimental is enabled
+[19:12:00] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: AHEAD Target: null
+[19:12:05] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:05] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:05] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:05] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:05] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:05] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:05] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:05] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:05] [Server thread/INFO] [FML]: Injecting itemstacks
+[19:12:05] [Server thread/INFO] [FML]: Itemstack injection complete
+[19:12:05] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Loading properties
+[19:12:05] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Default game type: CREATIVE
+[19:12:05] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Generating keypair
+[19:12:05] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Starting Minecraft server on *:25565
+[19:12:05] [Server thread/INFO] [net.minecraft.network.NetworkSystem]: Using epoll channel type
+[19:12:05] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:12:05] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[19:12:05] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:12:05] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:12:06] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:06] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:06] [Server thread/INFO] [FML]: Injecting itemstacks
+[19:12:06] [Server thread/INFO] [FML]: Itemstack injection complete
+[19:12:06] [Server thread/WARN] [FML]: No types have been added to Biome trolltrolltrollmod:tnt, types have been assigned on a best-effort guess: [FOREST]
+[19:12:06] [Server thread/INFO] [Waila]: Starting Waila...
+[19:12:06] [Server thread/INFO] [Waila]: Gathering annotated plugins...
+[19:12:06] [Server thread/INFO] [Waila]: Gathering wrapped IMC plugins...
+[19:12:06] [Server thread/INFO] [Waila]: Registering plugins...
+[19:12:06] [Server thread/INFO] [Waila]: Registering plugin at mcp.mobius.waila.addons.core.PluginCore
+[19:12:06] [Server thread/INFO] [Waila]: Registering plugin at mcp.mobius.waila.addons.capability.PluginCapability
+[19:12:06] [Server thread/INFO] [Waila]: Registering plugin at mcp.mobius.waila.addons.minecraft.PluginMinecraft
+[19:12:06] [Server thread/INFO] [Waila]: Starting Waila took 46.44 ms
+[19:12:06] [Server thread/INFO] [FML]: Forge Mod Loader has successfully loaded 20 mods
+[19:12:06] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Preparing level "world"
+[19:12:06] [Server thread/INFO] [FML]: Injecting existing registry data into this server instance
+[19:12:07] [Server thread/INFO] [FML]: Applying holder lookups
+[19:12:07] [Server thread/INFO] [FML]: Holder lookups applied
+[19:12:07] [Server thread/INFO] [FML]: Loading dimension 0 (world) (net.minecraft.server.dedicated.DedicatedServer@403ec655)
+[19:12:08] [Server thread/INFO] [net.minecraft.advancements.AdvancementList]: Loaded 490 advancements
+[19:12:08] [Server thread/INFO] [FML]: Loading dimension -1 (world) (net.minecraft.server.dedicated.DedicatedServer@403ec655)
+[19:12:08] [Server thread/INFO] [FML]: Loading dimension 1 (world) (net.minecraft.server.dedicated.DedicatedServer@403ec655)
+[19:12:08] [Server thread/INFO] [FML]: Loading dimension 24 (world) (net.minecraft.server.dedicated.DedicatedServer@403ec655)
+[19:12:08] [Server thread/INFO] [FML]: Loading dimension 3 (world) (net.minecraft.server.dedicated.DedicatedServer@403ec655)
+[19:12:08] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Preparing start region for level 0
+[19:12:10] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Preparing spawn area: 0%
+[19:12:11] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Preparing spawn area: 43%
+[19:12:11] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Done (4.977s)! For help, type "help" or "?"
+[19:12:12] [Server thread/INFO] [Quark ASM]: Transforming net.minecraft.enchantment.EnchantmentHelper
+[19:12:12] [Server thread/INFO] [Quark ASM]: Applying Transformation to method (Names [getEnchantments, func_82781_a] Descriptor (Lnet/minecraft/item/ItemStack;)Ljava/util/Map;)
+[19:12:12] [Server thread/INFO] [Quark ASM]: Located Method, patching...
+[19:12:12] [Server thread/INFO] [Quark ASM]: Located patch target node INVOKEVIRTUAL net/minecraft/item/ItemStack.func_77986_q ()Lnet/minecraft/nbt/NBTTagList;
+[19:12:12] [Server thread/INFO] [Quark ASM]: Patch result: true
+[19:12:12] [Server thread/INFO] [FML]: Unloading dimension -1
+[19:12:12] [Server thread/INFO] [FML]: Unloading dimension 1
+[19:12:12] [Server thread/INFO] [FML]: Unloading dimension 24
+[19:12:28] [Netty Epoll Server IO #1/INFO] [FML]: Client protocol version 2
+[19:12:28] [Netty Epoll Server IO #1/INFO] [FML]: Client attempting to join with 26 mods : minecraft@1.12.2,cml@1.2,openmodscore@0.12.2,fakecowmod@1.0.0,openmods@0.12.2,jei@4.16.1.1013,rafradek_tf2_weapons@1.6.2a,aggressive-chickens@1.7,rpginventory@1.12.2,howlingmoon@0.9,tor@4.2.16,musicplayer@2.1.1.331,sexmod@1.1.0,quark@r1.6-179,subcommonlib@1.2.0.1,mcp@9.42,fnafmusicmod@1.0.0,autoreglib@1.3-32,FML@8.0.99.99,dnzskibiditoilet_de@Alpha 0.1,uteamcore@2.2.5.375,trolltrolltrollmod@1.1.0,waila@1.8.26,forge@14.23.5.2860,geckolib3@3.0.30,openblocks@1.8.1
+[19:12:29] [Server thread/INFO] [FML]: [Server thread] Server side modded connection established
+[19:12:29] [Server thread/INFO] [net.minecraft.server.management.PlayerList]: Goveelvro[/127.180.244.110:46019] logged in with entity id 426 at (-28.21497450672335, 86.85166328308685, 207.24615241563922)
+[19:12:29] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer]: Goveelvro joined the game
+[19:12:29] [Server thread/INFO] [Waila]: Player EntityPlayerMP['Goveelvro'/426, l='world', x=-28.21, y=86.85, z=207.25] connected. Sending ping
+[19:16:39] [Server thread/WARN] [net.minecraft.network.NetHandlerPlayServer]: Goveelvro moved too quickly! -10.155723397604937,0.1713219668461221,0.9027740598174319
+[19:16:48] [Server thread/WARN] [net.minecraft.network.NetHandlerPlayServer]: Goveelvro moved too quickly! -10.607724791889254,0.0,-2.5106160150321557
+[19:21:22] [Server thread/WARN] [net.minecraft.server.MinecraftServer]: Can't keep up! Did the system time change, or is the server overloaded? Running 3128ms behind, skipping 62 tick(s)
+[19:21:33] [Server thread/WARN] [net.minecraft.network.NetHandlerPlayServer]: Goveelvro moved too quickly! 3.7773619599223593,4.200000047683716,8.76862796540965
